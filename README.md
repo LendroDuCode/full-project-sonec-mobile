@@ -48,3 +48,8 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+
+Liens de recherche:
+https://chatgpt.com/c/692f2298-8b88-8327-81e9-ccbfc3284453
+https://chat.qwen.ai/c/ac74f5bf-7c39-421e-8bb8-4b42893953a2
